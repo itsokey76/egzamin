@@ -1,0 +1,16 @@
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.photo-block {
+  width: 300px;
+}
+
+.photo-block img {
+  margin: 5px;
+  border-radius: 10px;
+  width: 290px;
+  height: 200px;
+  object-fit: cover;
+}
